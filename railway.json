@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "cd server && python3 main.py",
+    "healthcheckPath": "/health"
+  }
+}

@@ -1,0 +1,68 @@
+Legify AI - Complete Project: Technology & Tooling Inventory
+============================================================
+
+FRONTEND
+--------
+Frameworks & Libraries:
+- React (Open-Source) – UI library
+- TypeScript (Open-Source) – Type-safe JavaScript
+- Vite (Open-Source) – Frontend build tool
+- Tailwind CSS (Open-Source) – Utility-first CSS framework
+- Lucide-react (Open-Source) – Icon library
+- React Router (Open-Source) – Routing
+- Jest (Open-Source) – Unit testing
+- ESLint, Prettier (Open-Source) – Linting and formatting
+
+APIs/SDKs:
+- Fetch API (Open-Source, browser-native) – HTTP requests to backend
+- Custom REST API (Open-Source, your backend) – For authentication, chat, PDF upload, etc.
+
+Deployment:
+- Vercel (Proprietary, Free/Commercial) – Hosting and CI/CD
+
+BACKEND
+-------
+Frameworks & Libraries:
+- FastAPI (Open-Source) – Python web framework
+- Uvicorn (Open-Source) – ASGI server
+- Pydantic (Open-Source) – Data validation
+- PyMongo (Open-Source) – MongoDB client
+- python-jose (Open-Source) – JWT authentication
+- passlib (Open-Source) – Password hashing
+- python-multipart (Open-Source) – File uploads
+- python-dotenv (Open-Source) – Environment variable management
+
+AI/ML:
+- Google Generative AI SDK (google-generativeai) (Proprietary, Free/Commercial) – Gemini model API integration
+
+OCR & PDF Processing:
+- pytesseract (Open-Source) – Python wrapper for Tesseract OCR
+- pdf2image (Open-Source) – PDF to image conversion
+- Pillow (Open-Source) – Image processing
+- pypdf (Open-Source) – PDF file handling
+- opencv-python (Open-Source) – Image preprocessing
+
+System Tools:
+- Tesseract OCR (Open-Source) – System binary for OCR
+- Poppler-utils (Open-Source) – PDF rendering (for pdf2image)
+
+Database:
+- MongoDB (Open-Source/Commercial) – Document database
+
+Deployment:
+- Railway (Proprietary, Free/Commercial) – Backend hosting and CI/CD
+- Docker (Open-Source) – Containerization for deployment
+
+OTHER TOOLS & CONFIGURATIONS
+---------------------------
+- Git (Open-Source) – Version control
+- GitHub (Proprietary, Free/Commercial) – Code hosting
+- Git LFS (Open-Source) – Large file storage for datasets
+- .env files – Environment variable management
+
+LICENSING SUMMARY
+-----------------
+- Open-Source: Most core libraries, frameworks, and tools (React, FastAPI, MongoDB, Tesseract, etc.)
+- Proprietary/Commercial: Vercel, Railway, Google Generative AI SDK (Gemini API), GitHub (free/commercial plans)
+
+No JARs or DLLs are used, as this is a Python/JavaScript stack.

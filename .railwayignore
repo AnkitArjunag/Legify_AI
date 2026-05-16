@@ -1,0 +1,15 @@
+# Exclude large datasets from Railway deployment
+datasets/
+*.json
+node_modules/
+.git/
+dist/
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.production
+.vercel/
+venv/

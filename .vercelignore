@@ -1,0 +1,13 @@
+# Exclude large datasets from Vercel deployment
+datasets/
+server/
+node_modules/
+.git/
+.DS_Store
+*.log
+.env
+.env.local
+.env.production
+__pycache__/
+*.pyc
+venv/
